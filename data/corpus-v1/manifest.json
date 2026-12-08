@@ -1,0 +1,76 @@
+{
+  "bytes": 453734,
+  "duckdb_version": "1.4.3",
+  "max_shard_bytes": 1000000,
+  "partitions": [
+    {
+      "bytes": 41086,
+      "path": "project=brouter/part-0000.parquet",
+      "project": "brouter",
+      "rows": 10,
+      "sha256": "c14087843f4b4322b478906263bd27023d70812c1cbdc9701cd013e0509a2383",
+      "source_bytes": 147098
+    },
+    {
+      "bytes": 34386,
+      "path": "project=comaps/part-0000.parquet",
+      "project": "comaps",
+      "rows": 9,
+      "sha256": "bf878151f8e5afb7b82a16ea609fee59642880e66f4e052fd2491e2317d6c7a6",
+      "source_bytes": 127768
+    },
+    {
+      "bytes": 54511,
+      "path": "project=graphhopper/part-0000.parquet",
+      "project": "graphhopper",
+      "rows": 15,
+      "sha256": "8fc870b025776943446579b7e0fdcb32807470bc95f86895f87a6f970f28e7cb",
+      "source_bytes": 211131
+    },
+    {
+      "bytes": 53768,
+      "path": "project=horizon-nav/part-0000.parquet",
+      "project": "horizon-nav",
+      "rows": 9,
+      "sha256": "3697fc3ee639d29c3f64440e642dded81da7a6dd5fb346f011227b227c84326f",
+      "source_bytes": 150654
+    },
+    {
+      "bytes": 103319,
+      "path": "project=navit/part-0000.parquet",
+      "project": "navit",
+      "rows": 6,
+      "sha256": "482bb29de5f49915eb3ad2ee693bdc7d8ba2581276157e264c46f1ab0f658f91",
+      "source_bytes": 417566
+    },
+    {
+      "bytes": 33336,
+      "path": "project=organic-maps/part-0000.parquet",
+      "project": "organic-maps",
+      "rows": 10,
+      "sha256": "bbcc7fe64cb34d3acd04c0f164c5f6ac3b34dc3c0e243c5483563207625d7994",
+      "source_bytes": 112905
+    },
+    {
+      "bytes": 110331,
+      "path": "project=osmand/part-0000.parquet",
+      "project": "osmand",
+      "rows": 15,
+      "sha256": "f49b101ecd30296cad3a13a5fe75caa7860974e2546d2851d38a44d29bb80d8c",
+      "source_bytes": 425132
+    },
+    {
+      "bytes": 22997,
+      "path": "project=osmand-core/part-0000.parquet",
+      "project": "osmand-core",
+      "rows": 3,
+      "sha256": "14d2aa364c16e49e227870617600b4a00b07efc183ef623c3d9645303bfbbcac",
+      "source_bytes": 87424
+    }
+  ],
+  "rows": 77,
+  "schema": "satnav-source-study.v1",
+  "source_bytes": 1679678,
+  "source_commit": "aa7ab06627b7d9b87ffe4268a5ad2d10a98a8074",
+  "source_repo": "Ventusltd/satnav"
+}
