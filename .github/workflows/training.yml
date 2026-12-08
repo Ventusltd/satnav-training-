@@ -1,0 +1,45 @@
+name: CC001 training corpus
+on:
+  push:
+    branches: [engineering/cc001-training-parquet-01]
+    paths: ['tools/**', '.github/workflows/training.yml', 'requirements.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cc001-training-parquet-01
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/engineering/cc001-training-parquet-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Ventusltd/satnav
+          ref: aa7ab06627b7d9b87ffe4268a5ad2d10a98a8074
+          path: source-checkout
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --disable-pip-version-check -r requirements.txt
+      - name: Verify input and build twice
+        run: |
+          test "$(git -C source-checkout rev-parse HEAD)" = aa7ab06627b7d9b87ffe4268a5ad2d10a98a8074
+          python3 source-checkout/research/upstream/verify.py
+          python3 tools/build.py source-checkout/research/upstream "$RUNNER_TEMP/build-a"
+          python3 tools/build.py source-checkout/research/upstream "$RUNNER_TEMP/build-b"
+          diff -r "$RUNNER_TEMP/build-a" "$RUNNER_TEMP/build-b"
+          python3 tools/verify.py source-checkout/research/upstream "$RUNNER_TEMP/build-a"
+      - name: Publish verified shards to exclusive branch only
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e data/corpus-v1
+          mkdir -p data
+          cp -a "$RUNNER_TEMP/build-a" data/corpus-v1
+          git add data/corpus-v1
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Data: publish verified CC001 source corpus v1'
+          git push origin HEAD:refs/heads/engineering/cc001-training-parquet-01
