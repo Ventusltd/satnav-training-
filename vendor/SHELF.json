@@ -1,0 +1,1094 @@
+{
+ "schema": "ventusltd.library-shelf.v1",
+ "created": "2026-12-12",
+ "rule": "Pinned and fingerprinted. Never edited in place: a new version is a new folder. vendor/verify.py must pass.",
+ "fetched_with": "npm pack <spec> --ignore-scripts; sha512 of each tarball checked against the registry dist.integrity before unpacking; no package script was run",
+ "total_bytes": 41511414,
+ "file_count": 97,
+ "libraries": [
+  {
+   "name": "proj4",
+   "npm": "proj4",
+   "version": "2.23.0",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/proj4/-/proj4-2.23.0.tgz",
+   "integrity": "sha512-vb1Z/dOztEyXg5JC2LgKc2ye+md4qUdwH/RLS0EUUMKzoIsAC2PT1IGKPIDv9qg51p7uONn93qTh9gtfh+GmOQ==",
+   "tarball_bytes": 219432,
+   "bundled": [
+    "wkt-parser@1.9.0 (MIT)",
+    "mgrs@1.0.0 (MIT)"
+   ],
+   "purpose": "Coordinate projection: WGS84 to British National Grid EPSG:27700 and Irish ITM EPSG:2157 for every route request.",
+   "deterministic": "yes within one JavaScript engine; pure JS doubles, but Math.sin/cos/atan2 are implementation-approximated, so last-bit differences between engines (V8 vs JavaScriptCore) are possible",
+   "load": "UMD single file. Same-origin: fetch, check sha256, import a blob module that wraps it with module/exports.",
+   "used_by": [
+    "GridAtlas (Ventusltd/gridatlas) Walking pilot (today from cdn.jsdelivr.net, unpinned)"
+   ],
+   "bytes": 140581,
+   "files": [
+    {
+     "path": "proj4/2.23.0/dist/proj4.js",
+     "bytes": 135971,
+     "sha256": "3c800c9082229fe58fef68ed458b720ec81d9e9a398e71908275aeaecd76b437",
+     "from": "npm tarball"
+    },
+    {
+     "path": "proj4/2.23.0/LICENSE.md",
+     "bytes": 1454,
+     "sha256": "d514fd8b286fc00a5c97a29f8a99b73f1a4053bbdd00c400aee5f24a1b6b301e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "proj4/2.23.0/AUTHORS",
+     "bytes": 549,
+     "sha256": "2017596393624244fb93b88a4c7ae21e7e82ec625e5a79fafa9c87115b6edc6d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "proj4/2.23.0/NOTICES/wkt-parser-1.9.0-LICENSE.md",
+     "bytes": 1454,
+     "sha256": "d514fd8b286fc00a5c97a29f8a99b73f1a4053bbdd00c400aee5f24a1b6b301e",
+     "from": "licence notice"
+    },
+    {
+     "path": "proj4/2.23.0/NOTICES/mgrs-1.0.0-license.md",
+     "bytes": 1153,
+     "sha256": "069adb09f8be7a8d31415c476b5e25ea2da2f5150e69e32ac69179826f9d33b5",
+     "from": "licence notice"
+    }
+   ]
+  },
+  {
+   "name": "hyparquet",
+   "npm": "hyparquet",
+   "version": "1.35.0",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/hyparquet/-/hyparquet-1.35.0.tgz",
+   "integrity": "sha512-q3OnNzTk/o4zMeMA4O0UE0+nTOwRBV+o82tV5e+/R75SSQH5+Ty4JsXktygoiC9xiUqd1FPY6qItNABb5oA0Lg==",
+   "tarball_bytes": 77061,
+   "bundled": [],
+   "purpose": "Parquet reader for the CC-001 road federation cells (generation a9e6816c7a20).",
+   "deterministic": "yes (integer and byte decoding; pure JS)",
+   "load": "ESM, 28 files with relative imports only; import src/index.js from the same origin after checking every file sha256. src/node.js (imports fs) and types.d.ts are left out.",
+   "used_by": [
+    "GridAtlas (Ventusltd/gridatlas) cc001-parquet.mjs (today from cdn.jsdelivr.net +esm, unpinned)"
+   ],
+   "bytes": 212691,
+   "files": [
+    {
+     "path": "hyparquet/1.35.0/src/alp.js",
+     "bytes": 9389,
+     "sha256": "ac35c5f5a741bd720226c86329dcad915f9c29ba4dfe89107d84587cf861106d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/assemble.js",
+     "bytes": 6849,
+     "sha256": "2c27ed1ed6ca5889406e95ecd23b88f226bd225b3117843581ea994b93e869d8",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/bloom.js",
+     "bytes": 8496,
+     "sha256": "5176840840f50bfb5b5d2dac7a6e76b86bfa3e8a6f56dee6f1dcaaa849678c41",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/column.js",
+     "bytes": 11298,
+     "sha256": "36e8f90a213cf34b43aec6b166a6a4fa247b45763dc3f3399945b1583fab8f28",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/constants.js",
+     "bytes": 1738,
+     "sha256": "698c3994b5af354c9c7cb530e97b1a8d705e12b3b2d67034d19ca87ffd93e700",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/convert.js",
+     "bytes": 7919,
+     "sha256": "ac60885c40175031503539fa13d24fdc193a1c0fb40d9c762a4a4f4aba694183",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/datapage.js",
+     "bytes": 10446,
+     "sha256": "72b3a737b5732fb15781f13f494319f9c1ed4c470758e82acbec4b6a04971f05",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/delta.js",
+     "bytes": 7005,
+     "sha256": "f8422e1edab94d615d5cdb0c8a28a28475b257fe05704eb061b09a879ae88406",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/encoding.js",
+     "bytes": 4487,
+     "sha256": "bdf777d370fc2d70b630cae537318308694743aae696c93dd5fa6b944a75d496",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/filter.js",
+     "bytes": 16155,
+     "sha256": "54fc589dcc9c50e3ee8d92885f9280ecead3a8850aaef42a78bb5f2f3863acdb",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/geoparquet.js",
+     "bytes": 1399,
+     "sha256": "3be4dc1294c2a6f441411acb631f4ccecc3c42447c3c5bb55c0def2b23703b05",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/index.js",
+     "bytes": 3509,
+     "sha256": "825103ddf13d758244935efd250c60dd48730f016cb179b470725180075fcf43",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/indexes.js",
+     "bytes": 1509,
+     "sha256": "a1532b7901db4faa9924478f1b7faea939b73400370d47818b23f8833103a7f5",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/metadata.js",
+     "bytes": 15221,
+     "sha256": "cec0fc854930fe1ce9232b1320f88d9640cae4345f2c52fd26ad8875e637c008",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/plain.js",
+     "bytes": 5452,
+     "sha256": "39761e015fdba42d4eed6e182f3fa383891be918ba6c1321155ccbc804de7308",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/plan.js",
+     "bytes": 22702,
+     "sha256": "a20677ac39c48fd3d28cac29542ba7017194607e80df9bd6162023350b70e86a",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/query.js",
+     "bytes": 6073,
+     "sha256": "0f102de27b96519de35c0ba6f58a915211712c26108aa9dada027a9f7bc094e5",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/read.js",
+     "bytes": 8248,
+     "sha256": "8c3c69e24a3c20c96405942c38e50d4dac80eb4a34ffc1e7b6defdd4038d159e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/rowgroup.js",
+     "bytes": 11355,
+     "sha256": "2a351cb10b0ca7428caf7d34d8b9d87c65415ecbad849a9e1c80b3ff4f78759d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/scan.js",
+     "bytes": 12082,
+     "sha256": "63125d6acc8bc0a657f9124dd17c397b36655ab942d0db6c79e56bdee5720389",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/schema.js",
+     "bytes": 4506,
+     "sha256": "7e6c8d1cd0e369cab4db8571a145d02e7b2bd60aab9c59dd0f7933f645471cef",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/snappy.js",
+     "bytes": 3626,
+     "sha256": "e80c24e127874e562d47d685b9712b8067ce76354e24883d0a8badacfd16b8a6",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/thrift.js",
+     "bytes": 4300,
+     "sha256": "fcb6a833726b1d84b2d43b8b5539a78ce8f302a0005123d5a7c6cff8f007f386",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/utils.js",
+     "bytes": 9336,
+     "sha256": "ff6b994f209366a21fa34240dc230ed7b84fd5db1ad4c63f91134b26e2397ec5",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/variant.js",
+     "bytes": 10939,
+     "sha256": "caf5e1a6f48cf96b8cb02ffbf7437f10f848c007342065d0100d67346dd16368",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/wkb.js",
+     "bytes": 3408,
+     "sha256": "0328003b13e78a07482c989fe141e61f9e6075b2ff05c44be287fa39328bb37a",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/src/xxhash.js",
+     "bytes": 2581,
+     "sha256": "f51da25c070700500243d954bf5bebff0888d507e3019068c276e3206a51fabe",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/LICENSE",
+     "bytes": 1046,
+     "sha256": "6e19a315e03f36020f37dedcb1dd93b4eba6ebfd94ccdd13ec55b940776fb55e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "hyparquet/1.35.0/package.json",
+     "bytes": 1617,
+     "sha256": "59cdfa3e1128a871fdbc64e2b552e1203a0beb4b65227b4d8552c8aa439a9fe8",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "fzstd",
+   "npm": "fzstd",
+   "version": "0.1.1",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/fzstd/-/fzstd-0.1.1.tgz",
+   "integrity": "sha512-dkuVSOKKwh3eas5VkJy1AW1vFpet8TA/fGmVA5krThl8YcOVE/8ZIoEA1+U1vEn5ckxxhLirSdY837azmbaNHA==",
+   "tarball_bytes": 20277,
+   "bundled": [],
+   "purpose": "Zstandard decompression of the Parquet column chunks.",
+   "deterministic": "yes (integer decoding; pure JS)",
+   "load": "ESM single file, no imports; same-origin fetch, check sha256, import from a blob URL.",
+   "used_by": [
+    "GridAtlas (Ventusltd/gridatlas) cc001-parquet.mjs (today from cdn.jsdelivr.net, unpinned)"
+   ],
+   "bytes": 25476,
+   "files": [
+    {
+     "path": "fzstd/0.1.1/esm/index.mjs",
+     "bytes": 24407,
+     "sha256": "1a901fc5a58c349bbdb4f2aa1e688637ef56891ec58243a9f0cd863166b0d2a4",
+     "from": "npm tarball"
+    },
+    {
+     "path": "fzstd/0.1.1/LICENSE",
+     "bytes": 1069,
+     "sha256": "62249119bb7df6e54300f37a37145c26a6d4420410aac8881a119c5b427cf751",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "maplibre-gl",
+   "npm": "maplibre-gl",
+   "version": "3.6.2",
+   "license": "BSD-3-Clause",
+   "registry_license": "BSD-3-Clause",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/maplibre-gl/-/maplibre-gl-3.6.2.tgz",
+   "integrity": "sha512-krg2KFIdOpLPngONDhP6ixCoWl5kbdMINP0moMSJFVX7wX1Clm2M9hlNKXS8vBGlVWwR5R3ZfI6IPrYz7c+aCQ==",
+   "tarball_bytes": 4590895,
+   "bundled": [
+    "see LICENSE.txt (it lists the bundled third-party licences)"
+   ],
+   "purpose": "The map renderer GridAtlas already uses (version 3.6.2 pinned in 28 places); fingerprinted here so an offline pack can carry the exact bytes.",
+   "deterministic": "no for pixels (WebGL, GPU floating point); the style and data logic are deterministic",
+   "load": "UMD single file plus CSS. Byte-identical to GridAtlas atlas/satnav/releases/b258661c.../satnav-cc001-app/maplibre-gl.js (sha256 c46084df...).",
+   "used_by": [
+    "GridAtlas (Ventusltd/gridatlas) map shell and SatNav app"
+   ],
+   "bytes": 832489,
+   "files": [
+    {
+     "path": "maplibre-gl/3.6.2/dist/maplibre-gl.js",
+     "bytes": 762783,
+     "sha256": "c46084df69bbaa995b301a515274a86ec53905c78459b80dccbc27a0c0b8d13b",
+     "from": "npm tarball"
+    },
+    {
+     "path": "maplibre-gl/3.6.2/dist/maplibre-gl.css",
+     "bytes": 63722,
+     "sha256": "731181d400d65a8b09d842f55b70bc4dc11010b15b8549e2c65a69d233fbdd2e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "maplibre-gl/3.6.2/LICENSE.txt",
+     "bytes": 5984,
+     "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "pmtiles",
+   "npm": "pmtiles",
+   "version": "4.5.0",
+   "license": "BSD-3-Clause",
+   "registry_license": "BSD-3-Clause",
+   "license_note": "The npm tarball carries no licence file. LICENSE here is protomaps/PMTiles LICENSE (BSD-3-Clause) read from raw.githubusercontent.com branch main on 2026-12-12 (no v4.5.0 tag path exists); sha256 recorded below.",
+   "tarball": "https://registry.npmjs.org/pmtiles/-/pmtiles-4.5.0.tgz",
+   "integrity": "sha512-CBeD4SoUluFziGdy/8k7FOjQxQy486n+929W/tWophauvMICpkZ26vGBWhDt/6b1FZQWNaf4jFdT/5+q0Wii5w==",
+   "tarball_bytes": 96124,
+   "bundled": [
+    "fflate (MIT), notice kept"
+   ],
+   "purpose": "Read single-file PMTiles archives (vector or raster tiles) with byte-range or whole-file access: the offline basemap pack format.",
+   "deterministic": "yes (byte addressing and decompression)",
+   "load": "IIFE single file (global pmtiles). The ESM build imports fflate by bare name and is not shelved.",
+   "used_by": [
+    "future offline basemap pack (F01 architecture)"
+   ],
+   "bytes": 24816,
+   "files": [
+    {
+     "path": "pmtiles/4.5.0/dist/pmtiles.js",
+     "bytes": 20229,
+     "sha256": "caf981bc46f6327ee7e65d5dc964d89d38a69f60edca2bd4c5c890c21b554c6c",
+     "from": "npm tarball"
+    },
+    {
+     "path": "pmtiles/4.5.0/README.md",
+     "bytes": 1805,
+     "sha256": "7dca35b3f6f9b667cced742cb4d49126989906265deda33771140cad80d5c0cd",
+     "from": "npm tarball"
+    },
+    {
+     "path": "pmtiles/4.5.0/LICENSE",
+     "bytes": 1713,
+     "sha256": "0371c38f338835f7fc13ed71176f3d92144e22c8b736a31cced57adbbeb647b3",
+     "from": "upstream licence text, raw.githubusercontent.com (see license_note)"
+    },
+    {
+     "path": "pmtiles/4.5.0/NOTICES/fflate-0.8.2-LICENSE",
+     "bytes": 1069,
+     "sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+     "from": "licence notice"
+    }
+   ]
+  },
+  {
+   "name": "fflate",
+   "npm": "fflate",
+   "version": "0.8.2",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/fflate/-/fflate-0.8.2.tgz",
+   "integrity": "sha512-cPJU47OaAoCbg0pBvzsgpTPhmhqI5eJjh/JIu8tPj5q+T7iLvW/JAYUqmE7KOB4R1ZyEhzBaIQpQpardBF5z8A==",
+   "tarball_bytes": 168507,
+   "bundled": [],
+   "purpose": "Deflate/gzip/zip in the browser: unpacking gzip-compressed vector tiles and survey packs.",
+   "deterministic": "yes (integer codec)",
+   "load": "ESM single file, no imports.",
+   "used_by": [
+    "pmtiles, survey packs"
+   ],
+   "bytes": 90267,
+   "files": [
+    {
+     "path": "fflate/0.8.2/esm/browser.js",
+     "bytes": 89198,
+     "sha256": "8cc1f687e0159e977addb6b85e274dbd11e622cf151f4fcb7b85d49622ea43e7",
+     "from": "npm tarball"
+    },
+    {
+     "path": "fflate/0.8.2/LICENSE",
+     "bytes": 1069,
+     "sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "pbf",
+   "npm": "pbf",
+   "version": "5.2.1",
+   "license": "BSD-3-Clause",
+   "registry_license": "BSD-3-Clause",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/pbf/-/pbf-5.2.1.tgz",
+   "integrity": "sha512-5s6y6g3akGMF98eemb+3QZAWTCUHyox40TJOwcY4M1w40RvoXrfbRUVmY02RlRiEPyE6KVaM0xxfF4+4vjSJTQ==",
+   "tarball_bytes": 20721,
+   "bundled": [],
+   "purpose": "Protocol-buffer reader under Mapbox Vector Tiles.",
+   "deterministic": "yes",
+   "load": "ESM single file, no imports; dist/pbf.js is UMD.",
+   "used_by": [
+    "vector-tile decoding in a worker"
+   ],
+   "bytes": 35721,
+   "files": [
+    {
+     "path": "pbf/5.2.1/index.js",
+     "bytes": 24859,
+     "sha256": "8bce0b2f69a793dc1e286018117324bc7c73bed3daae7a9556679b72e1c428bb",
+     "from": "npm tarball"
+    },
+    {
+     "path": "pbf/5.2.1/dist/pbf.js",
+     "bytes": 9395,
+     "sha256": "a67d53aa220d7199d6fb5b4c365d6676cd1684c238537d70fba35d8995a02400",
+     "from": "npm tarball"
+    },
+    {
+     "path": "pbf/5.2.1/LICENSE",
+     "bytes": 1467,
+     "sha256": "fdf1d5279107d760c7df8c6edab1faab2b72ba17528273a8b417b08f1e12ebbe",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "mapbox-vector-tile",
+   "npm": "@mapbox/vector-tile",
+   "version": "3.0.0",
+   "license": "BSD-3-Clause",
+   "registry_license": "BSD-3-Clause",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/@mapbox/vector-tile/-/vector-tile-3.0.0.tgz",
+   "integrity": "sha512-Qf10S1uIHMk20ri/IVBnpS+esUEkVaR5Hftmz88jTInrpmWgPGJfPe3LVjjlE77trLx8tH6qjTG7uWH9hIq/0Q==",
+   "tarball_bytes": 5008,
+   "bundled": [],
+   "purpose": "Decode Mapbox Vector Tile features (roads, paths, buildings) from a PMTiles pack for routing or matching.",
+   "deterministic": "yes",
+   "load": "ESM; imports '@mapbox/point-geometry' by bare name (resolve to vendor/mapbox-point-geometry/1.1.0/index.js).",
+   "used_by": [
+    "future offline pack reader"
+   ],
+   "bytes": 11826,
+   "files": [
+    {
+     "path": "mapbox-vector-tile/3.0.0/index.js",
+     "bytes": 10326,
+     "sha256": "a65eab53263fd6383e5fbb4b973dec47ec5fd71a109e1d28aba0c4e1b54a039d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "mapbox-vector-tile/3.0.0/LICENSE.txt",
+     "bytes": 1500,
+     "sha256": "5b09a507df6f21d6c2112c46dcaf2927b9dbd8b580a08b542d8ec2f9191d783d",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "mapbox-point-geometry",
+   "npm": "@mapbox/point-geometry",
+   "version": "1.1.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/@mapbox/point-geometry/-/point-geometry-1.1.0.tgz",
+   "integrity": "sha512-YGcBz1cg4ATXDCM/71L9xveh4dynfGmcLDqufR+nQQy3fKwsAZsWd/x4621/6uJaeB9mwOHE6hPeDgXz9uViUQ==",
+   "tarball_bytes": 4300,
+   "bundled": [],
+   "purpose": "Point class used by vector-tile.",
+   "deterministic": "yes within one engine (uses Math.atan2/cos/sin for rotation helpers)",
+   "load": "ESM single file.",
+   "used_by": [
+    "mapbox-vector-tile"
+   ],
+   "bytes": 9280,
+   "files": [
+    {
+     "path": "mapbox-point-geometry/1.1.0/index.js",
+     "bytes": 8555,
+     "sha256": "eabf937b8397f00ee379cbcb7ed7083fc9e088fb7ca634758fc1c376af91780a",
+     "from": "npm tarball"
+    },
+    {
+     "path": "mapbox-point-geometry/1.1.0/LICENSE",
+     "bytes": 725,
+     "sha256": "0c0ede0036a425ff8b2d49341ea9aa8eccbeeae1ac4eb59874c9dd8bcf5186d3",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "flatbush",
+   "npm": "flatbush",
+   "version": "4.9.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/flatbush/-/flatbush-4.9.0.tgz",
+   "integrity": "sha512-rEnIhaT0LPOgg7RdrHWy6wE4D4bZuUwJ92lz0r3/eAgRzRBEyFftFUg+9CtTmnRVQ7Q3Ub93vUdNj8/9n9b5fA==",
+   "tarball_bytes": 14459,
+   "bundled": [
+    "flatqueue (ISC) in flatbush.js UMD"
+   ],
+   "purpose": "Static packed R-tree: nearest eligible road segment to a GPS fix, segments in a window, in microseconds.",
+   "deterministic": "yes (sorting by Hilbert value; plain arithmetic)",
+   "load": "index.js is ESM and imports 'flatqueue' by bare name; flatbush.js is a UMD bundle.",
+   "used_by": [
+    "segment snapping, map matching (WU1, WU7)"
+   ],
+   "bytes": 51251,
+   "files": [
+    {
+     "path": "flatbush/4.9.0/index.js",
+     "bytes": 27859,
+     "sha256": "9195e7dd88f58a743d4a878c3948793ee89d8dff7f58f41c5b9c4363465e3cd5",
+     "from": "npm tarball"
+    },
+    {
+     "path": "flatbush/4.9.0/flatbush.js",
+     "bytes": 21891,
+     "sha256": "591bd69b5685f5fe3fa8f738efc7da89de737a4da7dd2544f1746d3b2a8a534d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "flatbush/4.9.0/LICENSE",
+     "bytes": 750,
+     "sha256": "08a9d45b1300baf1925a966bcbec26cf9bd4137883d96b79089cba2c72d872bc",
+     "from": "npm tarball"
+    },
+    {
+     "path": "flatbush/4.9.0/NOTICES/flatqueue-3.1.0-LICENSE",
+     "bytes": 751,
+     "sha256": "dda6815257c8b5dd1c557507e0f49b592001a515fe4e9f152a2e7683f9d3a3b5",
+     "from": "licence notice"
+    }
+   ]
+  },
+  {
+   "name": "flatqueue",
+   "npm": "flatqueue",
+   "version": "3.1.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/flatqueue/-/flatqueue-3.1.0.tgz",
+   "integrity": "sha512-Ia4qIYrrsEqIRx3c3XhkT+QDLQuUV5ovsr6ah1rIgKT5wclhoGK3lAMS1bWRAWxlx7wtlTBpV7QXB5d9fOSRxA==",
+   "tarball_bytes": 3856,
+   "bundled": [],
+   "purpose": "Binary-heap priority queue for Dijkstra/A* route search.",
+   "deterministic": "yes (ties resolved by insertion order of the heap, fixed for fixed input)",
+   "load": "ESM single file.",
+   "used_by": [
+    "route search (WU7 long routes)"
+   ],
+   "bytes": 5366,
+   "files": [
+    {
+     "path": "flatqueue/3.1.0/index.js",
+     "bytes": 4615,
+     "sha256": "f621295eb3bdebcd3e0189fb18004b8c43af9707bdc7f6caa5d913ecdbcf149e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "flatqueue/3.1.0/LICENSE",
+     "bytes": 751,
+     "sha256": "dda6815257c8b5dd1c557507e0f49b592001a515fe4e9f152a2e7683f9d3a3b5",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "rbush",
+   "npm": "rbush",
+   "version": "4.0.1",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/rbush/-/rbush-4.0.1.tgz",
+   "integrity": "sha512-IP0UpfeWQujYC8Jg162rMNc01Rf0gWMMAb2Uxus/Q0qOFw4lCcq6ZnQEZwUoJqWyUGJ9th7JjwI4yIWo+uvoAQ==",
+   "tarball_bytes": 11590,
+   "bundled": [
+    "quickselect (ISC) in rbush.min.js"
+   ],
+   "purpose": "Dynamic R-tree for features added during a walk (hazards, observations).",
+   "deterministic": "yes",
+   "load": "index.js ESM imports 'quickselect' by bare name; rbush.min.js is UMD.",
+   "used_by": [
+    "field observations layer"
+   ],
+   "bytes": 22949,
+   "files": [
+    {
+     "path": "rbush/4.0.1/index.js",
+     "bytes": 15116,
+     "sha256": "43d5358b57cab22e9e9bddc81df9cd6ca37409a31b7c1d718504c6168b773661",
+     "from": "npm tarball"
+    },
+    {
+     "path": "rbush/4.0.1/rbush.min.js",
+     "bytes": 6007,
+     "sha256": "36a35169abe712e4da435d70544e75c2461f2c37552dba867f928a40bfcb0805",
+     "from": "npm tarball"
+    },
+    {
+     "path": "rbush/4.0.1/LICENSE",
+     "bytes": 1076,
+     "sha256": "bf20b07b8e41f306d22b73bfa6b0e248e81ee8caaa6a04285acb0b8e963c01ec",
+     "from": "npm tarball"
+    },
+    {
+     "path": "rbush/4.0.1/NOTICES/quickselect-3.0.0-LICENSE",
+     "bytes": 750,
+     "sha256": "238ddb00e12a420a54e060afa19bdab4f70bf49e0e2a8ebb1a5e851f9ef447df",
+     "from": "licence notice"
+    }
+   ]
+  },
+  {
+   "name": "quickselect",
+   "npm": "quickselect",
+   "version": "3.0.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/quickselect/-/quickselect-3.0.0.tgz",
+   "integrity": "sha512-XdjUArbK4Bm5fLLvlm5KpTFOiOThgfWWI4axAZDWg4E/0mKdZyI9tNEfds27qCi1ze/vwTR16kvmmGhRra3c2g==",
+   "tarball_bytes": 2206,
+   "bundled": [],
+   "purpose": "Selection algorithm under rbush.",
+   "deterministic": "yes",
+   "load": "ESM single file.",
+   "used_by": [
+    "rbush"
+   ],
+   "bytes": 2838,
+   "files": [
+    {
+     "path": "quickselect/3.0.0/index.js",
+     "bytes": 2088,
+     "sha256": "68b7f6be024c4133fee963502b24b804237144d8ec95d4f873a37f4749b89b72",
+     "from": "npm tarball"
+    },
+    {
+     "path": "quickselect/3.0.0/LICENSE",
+     "bytes": 750,
+     "sha256": "238ddb00e12a420a54e060afa19bdab4f70bf49e0e2a8ebb1a5e851f9ef447df",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "kdbush",
+   "npm": "kdbush",
+   "version": "4.1.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/kdbush/-/kdbush-4.1.0.tgz",
+   "integrity": "sha512-e9vurzrXJQrFX6ckpHP3bvj5l+9CnYzkxDNnNQ1h2QTqdWsUAJgXiKdGNcOa1EY85dU8KbQ+z/FdQdB7P+9yfQ==",
+   "tarball_bytes": 7875,
+   "bundled": [],
+   "purpose": "Static k-d tree for points: nearest mapped asset (transformer, pole) to where the walker stands.",
+   "deterministic": "yes",
+   "load": "ESM single file; kdbush.min.js UMD.",
+   "used_by": [
+    "asset proximity (recognition as confirmation)"
+   ],
+   "bytes": 17482,
+   "files": [
+    {
+     "path": "kdbush/4.1.0/index.js",
+     "bytes": 12973,
+     "sha256": "879feffa0d443787c752809bd975d106c5f98fbb81921bef9aed22e834a252d1",
+     "from": "npm tarball"
+    },
+    {
+     "path": "kdbush/4.1.0/kdbush.min.js",
+     "bytes": 3759,
+     "sha256": "9f71424fbe81197949819f6e9fc941f0fe24115d80a3e47675ee8551ef0cdb94",
+     "from": "npm tarball"
+    },
+    {
+     "path": "kdbush/4.1.0/LICENSE",
+     "bytes": 750,
+     "sha256": "0aba693a2c2e5b1b1465f9e06d29c21769450add9dbb7dc915b41a60e900196f",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "geokdbush",
+   "npm": "geokdbush",
+   "version": "2.1.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/geokdbush/-/geokdbush-2.1.0.tgz",
+   "integrity": "sha512-bMc7mu+SeUxtHwRpVvZ36qnZa/x8YAGuaPNeGDxd9bxp/jYuJ5GrUirUPz6UNiT+nn/79IQ4gCNan0y4alEUxw==",
+   "tarball_bytes": 4226,
+   "bundled": [],
+   "purpose": "Great-circle nearest-neighbour queries over a kdbush index.",
+   "deterministic": "yes within one engine (haversine with Math trig)",
+   "load": "ESM; imports 'tinyqueue' by bare name.",
+   "used_by": [
+    "asset proximity"
+   ],
+   "bytes": 8193,
+   "files": [
+    {
+     "path": "geokdbush/2.1.0/index.js",
+     "bytes": 7443,
+     "sha256": "ad1172eef15aed2bdc6cd2601abf4573867a9e1b1c95d351bdee7784bf97bf3c",
+     "from": "npm tarball"
+    },
+    {
+     "path": "geokdbush/2.1.0/LICENSE",
+     "bytes": 750,
+     "sha256": "780453e05abdc22307ee01c706a2e73f508d3e484fc4c804485ebf6fe0964694",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "tinyqueue",
+   "npm": "tinyqueue",
+   "version": "3.0.0",
+   "license": "ISC",
+   "registry_license": "ISC",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/tinyqueue/-/tinyqueue-3.0.0.tgz",
+   "integrity": "sha512-gRa9gwYU3ECmQYv3lslts5hxuIa90veaEcxDYuu3QGOIAEM2mOZkVHp48ANJuu1CURtRdHKUBY5Lm1tHV+sD4g==",
+   "tarball_bytes": 2267,
+   "bundled": [],
+   "purpose": "Small priority queue (geokdbush, and simple searches).",
+   "deterministic": "yes",
+   "load": "ESM single file.",
+   "used_by": [
+    "geokdbush"
+   ],
+   "bytes": 2442,
+   "files": [
+    {
+     "path": "tinyqueue/3.0.0/index.js",
+     "bytes": 1692,
+     "sha256": "4ab450ec366d74fd5721d2bf5cec0422451bbb80fe58169a21e0f9abf192ec18",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tinyqueue/3.0.0/LICENSE",
+     "bytes": 750,
+     "sha256": "780453e05abdc22307ee01c706a2e73f508d3e484fc4c804485ebf6fe0964694",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "geographiclib-geodesic",
+   "npm": "geographiclib-geodesic",
+   "version": "2.2.0",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/geographiclib-geodesic/-/geographiclib-geodesic-2.2.0.tgz",
+   "integrity": "sha512-cIedo9VTYb0DFufodgibDmVfsWe9EASqb/kUByl09xc6PZYvLvlc89BHCThtGTPf2OII/zWJGxsR3Uz6O7QOVw==",
+   "tarball_bytes": 73057,
+   "bundled": [],
+   "purpose": "Reference-grade ellipsoidal distances, bearings and areas (Karney); a check on the estate geodesy and on 10 km survey lengths.",
+   "deterministic": "yes within one engine (careful series, Math trig)",
+   "load": "UMD.",
+   "used_by": [
+    "survey distances, test oracle"
+   ],
+   "bytes": 135959,
+   "files": [
+    {
+     "path": "geographiclib-geodesic/2.2.0/geographiclib-geodesic.min.js",
+     "bytes": 32204,
+     "sha256": "06e3512904b346575f475f14d0b27ea0979dbcd2b0eddebf5f1eeefd234395b5",
+     "from": "npm tarball"
+    },
+    {
+     "path": "geographiclib-geodesic/2.2.0/geographiclib-geodesic.js",
+     "bytes": 102666,
+     "sha256": "ec534643e8790a3bacfff1191206f514eb7741586f0a5e37c6afaa8394ed3d89",
+     "from": "npm tarball"
+    },
+    {
+     "path": "geographiclib-geodesic/2.2.0/LICENSE.txt",
+     "bytes": 1089,
+     "sha256": "8df0455c90f6bb3efbabf3e225122654c438a09c2be5635cdd79472a0970247e",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "jsqr",
+   "npm": "jsqr",
+   "version": "1.4.0",
+   "license": "Apache-2.0",
+   "registry_license": "Apache-2.0",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz",
+   "integrity": "sha512-dxLob7q65Xg2DvstYkRpkYtmKm2sPJ9oFhrhmudT1dZvNFFTlroai3AWSpLey/w5vMcLBXRgOJsbXpdN9HzU/A==",
+   "tarball_bytes": 64745,
+   "bundled": [],
+   "purpose": "Read QR codes from camera frames (asset tags, survey pack links) fully offline.",
+   "deterministic": "yes (pure JS on pixel arrays)",
+   "load": "UMD single file.",
+   "used_by": [
+    "camera: asset tag confirmation"
+   ],
+   "bytes": 268243,
+   "files": [
+    {
+     "path": "jsqr/1.4.0/dist/jsQR.js",
+     "bytes": 256885,
+     "sha256": "bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859",
+     "from": "npm tarball"
+    },
+    {
+     "path": "jsqr/1.4.0/LICENSE",
+     "bytes": 11358,
+     "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "opencv-js",
+   "npm": "@techstark/opencv-js",
+   "version": "5.0.0-release.1",
+   "license": "Apache-2.0",
+   "registry_license": "Apache-2.0",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/@techstark/opencv-js/-/opencv-js-5.0.0-release.1.tgz",
+   "integrity": "sha512-PIm+eB0MFtieXoNC2GRao0dv/02sehG+Nv2nSW5D6pQm6J/4WqvDHm0RyoqOmGYQm67jdGiaOdIeTShCY3PIUg==",
+   "tarball_bytes": 4031133,
+   "bundled": [
+    "OpenCV 5.0.0 compiled to WebAssembly (Apache-2.0)"
+   ],
+   "purpose": "Classical image processing in the browser: edges, contours, perspective correction of a nameplate before OCR, feature matching of a view against a reference.",
+   "deterministic": "yes for the scalar WebAssembly path on fixed input (no GPU); SIMD/threads builds and any float reductions should be checked per device",
+   "load": "Single 13.3 MB UMD file with the WebAssembly embedded. Load only when the camera tool is opened.",
+   "used_by": [
+    "camera tools (later)"
+   ],
+   "bytes": 13310226,
+   "files": [
+    {
+     "path": "opencv-js/5.0.0-release.1/dist/opencv.js",
+     "bytes": 13298869,
+     "sha256": "b873c8211421da7b9bf41ae157a923f05a46a0b8d3e5904c44c6f3ad6d39a1bd",
+     "from": "npm tarball"
+    },
+    {
+     "path": "opencv-js/5.0.0-release.1/LICENSE",
+     "bytes": 11357,
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "tesseract.js",
+   "npm": "tesseract.js",
+   "version": "7.0.0",
+   "license": "Apache-2.0",
+   "registry_license": "Apache-2.0",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/tesseract.js/-/tesseract.js-7.0.0.tgz",
+   "integrity": "sha512-exPBkd+z+wM1BuMkx/Bjv43OeLBxhL5kKWsz/9JY+DXcXdiBjiAch0V49QR3oAJqCaL5qURE0vx9Eo+G5YE7mA==",
+   "tarball_bytes": 616435,
+   "bundled": [
+    "see dist/*.LICENSE.txt"
+   ],
+   "purpose": "Text recognition (OCR) for asset plates, substation names and cable labels; offline with the core and English data below (set workerPath, corePath, langPath to the same origin).",
+   "deterministic": "yes for a fixed core build and data on fixed pixels (WebAssembly, integer LSTM model)",
+   "load": "ESM or UMD; worker.min.js runs in a Web Worker.",
+   "used_by": [
+    "camera: nameplate text (later)"
+   ],
+   "bytes": 249460,
+   "files": [
+    {
+     "path": "tesseract.js/7.0.0/dist/tesseract.esm.min.js",
+     "bytes": 63220,
+     "sha256": "64871d76c75609fd5413b88a8171e2ef40deedd77d5875ba23df104b2d05eb29",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js/7.0.0/dist/tesseract.min.js",
+     "bytes": 62961,
+     "sha256": "000c27d9cd0def655f77b36c72a389c0ab13793aa31cb4d7aab56d09c0afbc7e",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js/7.0.0/dist/worker.min.js",
+     "bytes": 111307,
+     "sha256": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js/7.0.0/dist/worker.min.js.LICENSE.txt",
+     "bytes": 466,
+     "sha256": "45f54171aeaa1d10c0c1a66f374b7bba1f02472b1487fbe892eec04f840002ac",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js/7.0.0/dist/tesseract.min.js.LICENSE.txt",
+     "bytes": 149,
+     "sha256": "cdf963ced7d25a0f98901a547647b4d6e2dbe0197fd78c87a059a87b0e542fe2",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js/7.0.0/LICENSE.md",
+     "bytes": 11357,
+     "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "tesseract.js-core",
+   "npm": "tesseract.js-core",
+   "version": "7.0.0",
+   "license": "Apache-2.0",
+   "registry_license": "Apache-2.0",
+   "license_note": "",
+   "tarball": "https://registry.npmjs.org/tesseract.js-core/-/tesseract.js-core-7.0.0.tgz",
+   "integrity": "sha512-WnNH518NzmbSq9zgTPeoF8c+xmilS8rFIl1YKbk/ptuuc7p6cLNELNuPAzcmsYw450ca6bLa8j3t0VAtq435Vw==",
+   "tarball_bytes": 16935308,
+   "bundled": [
+    "Tesseract OCR and Leptonica compiled to WebAssembly (Apache-2.0 / BSD-2-Clause style)"
+   ],
+   "purpose": "The WebAssembly OCR engine: LSTM-only builds, SIMD and a non-SIMD fallback (the other 18 variants are left out).",
+   "deterministic": "yes (WebAssembly; SIMD and non-SIMD builds should give identical text, to be checked)",
+   "load": "Loaded by worker.min.js through corePath.",
+   "used_by": [
+    "tesseract.js"
+   ],
+   "bytes": 7807314,
+   "files": [
+    {
+     "path": "tesseract.js-core/7.0.0/tesseract-core-simd-lstm.wasm.js",
+     "bytes": 3899472,
+     "sha256": "c58b46a4c796c0b8afccf77591d5b875b6896b45d402bbce8caa6f5362447b38",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js-core/7.0.0/tesseract-core-lstm.wasm.js",
+     "bytes": 3896484,
+     "sha256": "eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract.js-core/7.0.0/LICENSE",
+     "bytes": 11358,
+     "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+     "from": "npm tarball"
+    }
+   ]
+  },
+  {
+   "name": "tesseract-data-eng",
+   "npm": "@tesseract.js-data/eng",
+   "version": "1.0.0",
+   "license": "Apache-2.0 AND MIT",
+   "registry_license": "MIT",
+   "license_note": "npm metadata says MIT; the data is tesseract-ocr/tessdata_best (Apache-2.0) integerized by naptha/tessdata (Apache-2.0). Both licence texts are kept (read from raw.githubusercontent.com tessdata_best main and naptha/tessdata gh-pages on 2026-12-12).",
+   "tarball": "https://registry.npmjs.org/@tesseract.js-data/eng/-/eng-1.0.0.tgz",
+   "integrity": "sha512-mbTumm6KQPUHyzTPQaF3ObXYnx0SqqfV2nabqFVQBwD6Kl7PhGSLSzOlfFTWy0P3BjghaSKA2W9GB19Jk+ZcTg==",
+   "tarball_bytes": 13839644,
+   "bundled": [],
+   "purpose": "English LSTM model (integerized best, 2.95 MB) for OCR. The 10.9 MB legacy-plus-LSTM file is left out.",
+   "deterministic": "data (no code)",
+   "load": "langPath points at this folder; tesseract.js reads eng.traineddata.gz.",
+   "used_by": [
+    "tesseract.js"
+   ],
+   "bytes": 2974784,
+   "files": [
+    {
+     "path": "tesseract-data-eng/1.0.0/4.0.0_best_int/eng.traineddata.gz",
+     "bytes": 2952873,
+     "sha256": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract-data-eng/1.0.0/README.md",
+     "bytes": 381,
+     "sha256": "adcb325473fe124291951a0a3d29fcb54b341828881570e45c42dc2a3a61a45d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "tesseract-data-eng/1.0.0/LICENSE-tessdata_best",
+     "bytes": 10173,
+     "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+     "from": "upstream licence text, raw.githubusercontent.com (see license_note)"
+    },
+    {
+     "path": "tesseract-data-eng/1.0.0/NOTICES/naptha-tessdata-LICENSE",
+     "bytes": 11357,
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+     "from": "upstream licence text, raw.githubusercontent.com (see license_note)"
+    }
+   ]
+  },
+  {
+   "name": "onnxruntime-web",
+   "npm": "onnxruntime-web",
+   "version": "1.31.1",
+   "license": "MIT",
+   "registry_license": "MIT",
+   "license_note": "The npm tarball carries no licence file; LICENSE (MIT) and ThirdPartyNotices.txt are from microsoft/onnxruntime tag v1.31.1 on raw.githubusercontent.com, read 2026-12-12.",
+   "tarball": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.31.1.tgz",
+   "integrity": "sha512-5GeH+bWQ+HxM10z7erGlsWqryrwMbSvm/1tkIsKTT48g0fI19VXVVC435t4t7VsPdSQeS7NmuZPXrQ73k82URw==",
+   "tarball_bytes": 34586352,
+   "bundled": [
+    "see ThirdPartyNotices.txt"
+   ],
+   "purpose": "Run small fixed-weight models (ONNX) on the phone CPU through WebAssembly: the runtime for any later imagery or sensor model. WebAssembly-only build; WebGPU/WebGL builds left out.",
+   "deterministic": "yes on the single-threaded WebAssembly path for a fixed model (set numThreads=1); multi-threaded reductions and WebGPU are not bit-reproducible",
+   "load": "ESM; set ort.env.wasm.wasmPaths to this folder (same origin).",
+   "used_by": [
+    "later imagery models (none shelved)"
+   ],
+   "bytes": 15271760,
+   "files": [
+    {
+     "path": "onnxruntime-web/1.31.1/dist/ort.wasm.min.mjs",
+     "bytes": 53725,
+     "sha256": "c21d9c326d453a4a61398270c804d5979e118540597cb0c07f7b3d64e6098234",
+     "from": "npm tarball"
+    },
+    {
+     "path": "onnxruntime-web/1.31.1/dist/ort-wasm-simd-threaded.mjs",
+     "bytes": 24738,
+     "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3",
+     "from": "npm tarball"
+    },
+    {
+     "path": "onnxruntime-web/1.31.1/dist/ort-wasm-simd-threaded.wasm",
+     "bytes": 14848852,
+     "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+     "from": "npm tarball"
+    },
+    {
+     "path": "onnxruntime-web/1.31.1/README.md",
+     "bytes": 5284,
+     "sha256": "3089f92ffb02d63365f05d870df5c6ac9bbaed096943b5b4fe55afd9b7a624f8",
+     "from": "npm tarball"
+    },
+    {
+     "path": "onnxruntime-web/1.31.1/LICENSE",
+     "bytes": 1073,
+     "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+     "from": "upstream licence text, raw.githubusercontent.com (see license_note)"
+    },
+    {
+     "path": "onnxruntime-web/1.31.1/ThirdPartyNotices.txt",
+     "bytes": 338088,
+     "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3",
+     "from": "upstream licence text, raw.githubusercontent.com (see license_note)"
+    }
+   ]
+  }
+ ]
+}
